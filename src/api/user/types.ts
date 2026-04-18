@@ -18,7 +18,6 @@ export interface UserInfoType {
 	phoneNumber: string
 	description: string
 	roles: Array<string>
-	// 路由可以在此处动态添加
 	menus?: AppRouteRecordRaw[]
 }
 
@@ -26,4 +25,30 @@ export interface AuthListProps {
 	label: string
 	name: string
 	auth: string[]
+}
+
+export interface UserItemType {
+	id: number
+	username: string
+	realName: string
+	email: string
+	phoneNumber: string
+	avatar: string
+	roles: string[]
+	status: number
+	createTime: number
+	updateTime: number
+}
+
+export interface UserListParams {
+	[key: string]: string | number | boolean | undefined
+	keyword?: string
+	status?: number | ""
+	pageSize?: number
+	current?: number
+}
+
+export interface BatchUpdateStatusParams {
+	ids: number[]
+	status: number
 }

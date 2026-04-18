@@ -91,5 +91,22 @@
 	"expandAll": "Expand All",
 	"collapseAll": "Collapse All",
 	"checkAll": "Check All",
-	"cancelAll": "Cancel All"
+	"cancelAll": "Cancel All",
+	"searchSuccess": "Search successful",
+	"resetSuccess": "Reset successful",
+	"batchEnable": "Batch Enable",
+	"batchDisable": "Batch Disable",
+	"batchEnableSuccess": "Batch enable successful",
+	"batchDisableSuccess": "Batch disable successful",
+	"operationFailed": "Operation failed",
+	"pleaseSelectItems": "Please select items to operate on",
+	"selectedCount": "{{count}} items selected",
+	"clearSelection": "Clear selection",
+	"clear": "Clear",
+	"selectionCleared": "Selection cleared",
+	"keywordPlaceholder": "Search username, real name or email",
+	"statusPlaceholder": "Select status",
+	"startDate": "Start date",
+	"endDate": "End date",
+	"roles": "Roles"
 }

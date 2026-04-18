@@ -24,6 +24,10 @@
 		"required": "Please enter your email",
 		"invalid": "The email format is incorrect"
 	},
+	"phoneNumber": {
+		"required": "Please enter your phone number",
+		"invalid": "The phone number format is incorrect"
+	},
 	"confirmPassword": {
 		"required": "Please enter the password again",
 		"invalid": "The password does not match"

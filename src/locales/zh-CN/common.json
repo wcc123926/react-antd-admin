@@ -91,5 +91,22 @@
 	"expandAll": "展开所有",
 	"collapseAll": "折叠所有",
 	"checkAll": "选择所有",
-	"cancelAll": "取消所有"
+	"cancelAll": "取消所有",
+	"searchSuccess": "搜索成功",
+	"resetSuccess": "重置成功",
+	"batchEnable": "批量启用",
+	"batchDisable": "批量禁用",
+	"batchEnableSuccess": "批量启用成功",
+	"batchDisableSuccess": "批量禁用成功",
+	"operationFailed": "操作失败",
+	"pleaseSelectItems": "请先选择要操作的数据",
+	"selectedCount": "已选择 {{count}} 项",
+	"clearSelection": "清除选择",
+	"clear": "清除",
+	"selectionCleared": "已清除选择",
+	"keywordPlaceholder": "搜索用户名、姓名或邮箱",
+	"statusPlaceholder": "选择状态",
+	"startDate": "开始日期",
+	"endDate": "结束日期",
+	"roles": "角色"
 }
