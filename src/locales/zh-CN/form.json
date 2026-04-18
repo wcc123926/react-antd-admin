@@ -24,6 +24,10 @@
 		"required": "请输入邮箱",
 		"invalid": "邮箱格式错误"
 	},
+	"phoneNumber": {
+		"required": "请输入手机号",
+		"invalid": "手机号格式错误"
+	},
 	"confirmPassword": {
 		"required": "请再次输入密码",
 		"invalid": "两次输入的密码不一致"

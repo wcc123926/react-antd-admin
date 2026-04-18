@@ -9,6 +9,10 @@
 	"user": {
 		"name": "User Name",
 		"id": "User Id",
+		"username": "Username",
+		"realName": "Real Name",
+		"email": "Email",
+		"phoneNumber": "Phone Number",
 		"addUser": "Add User",
 		"editUser": "Edit User"
 	},
